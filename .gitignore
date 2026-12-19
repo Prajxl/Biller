@@ -1,0 +1,12 @@
+﻿target/
+.classpath
+.project
+.settings/
+*.class
+.idea/
+*.iml
+.env
+.env.*
+*.log
+application-local.properties
+application-local.yml
